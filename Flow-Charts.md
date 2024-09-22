@@ -1,0 +1,5 @@
+# Flow Charts 
+
+![Altotect](https://github.com/user-attachments/assets/df90c851-c518-426b-a009-71116d7d7dfd)
+
+It starts with IAQ Agents (Python scripts) that continuously read data, such as temperature, humidity, and CO2 levels, from a CSV file or live sensors every 5 seconds. This data is then stored in CrateDB, a database designed for real-time data storage. An Alert Agent (Python script) periodically checks the stored data to determine if any values exceed predefined thresholds. At the decision point, if the values do not exceed the thresholds, the process loops back, and the system continues to monitor the data without further action. However, if the values surpass the thresholds, a notification is triggered and sent to the relevant parties, such as hotel technicians. The process then either resets or continues monitoring, ending the current alert cycle.
